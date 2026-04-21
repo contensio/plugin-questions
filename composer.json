@@ -1,0 +1,32 @@
+{
+    "name": "contensio/plugin-questions",
+    "description": "Questions & Answers plugin for Contensio. Community Q&A with voting, accepted answers, and tags.",
+    "type": "library",
+    "license": "AGPL-3.0-or-later",
+    "keywords": ["contensio", "plugin", "questions", "answers", "qa", "community"],
+    "homepage": "https://contensio.com",
+    "authors": [
+        {
+            "name": "Iosif Gabriel Chimilevschi",
+            "homepage": "https://contensio.com",
+            "role": "Creator"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "contensio/contensio": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Contensio\\Questions\\": "src/"
+        }
+    },
+    "extra": {
+        "cms": {
+            "type": "plugin",
+            "provider": "Contensio\\Questions\\QuestionsServiceProvider"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

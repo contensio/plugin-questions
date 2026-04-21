@@ -1,0 +1,27 @@
+{
+    "name": "contensio/plugin-questions",
+    "label": "Questions & Answers",
+    "description": "Community Q&A board with voting, accepted answers, reputation points, and tags. Users ask questions, others answer and vote.",
+    "author": "Contensio",
+    "author_url": "https://contensio.com",
+    "version": "1.0.0",
+    "provider": "Contensio\\Questions\\QuestionsServiceProvider",
+    "autoload": {
+        "psr-4": {
+            "Contensio\\Questions\\": "src/"
+        }
+    },
+    "requires": {
+        "cms": "^2.0"
+    },
+    "menu": [
+        {
+            "placement": "content",
+            "label": "Questions",
+            "icon": "bi-patch-question",
+            "route": "contensio-questions.admin.index",
+            "permission": "plugins.configure"
+        }
+    ],
+    "removable": true
+}
